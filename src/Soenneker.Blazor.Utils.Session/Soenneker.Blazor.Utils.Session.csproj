@@ -47,7 +47,7 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.Asyncs.Locks" Version="11.0.142" />
         <PackageReference Include="Soenneker.Atomics.Longs" Version="11.0.43" />
-        <PackageReference Include="Soenneker.Blazor.Utils.Navigation" Version="11.0.1269" />
+        <PackageReference Include="Soenneker.Blazor.Utils.Navigation" Version="11.0.1270" />
         <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.121" />
     </ItemGroup>
 </Project>
